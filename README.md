@@ -4,11 +4,13 @@
 
 If you find our code, or the paper helpful, please cite the paper
 ```
-@article{chen2025concur,
-  title={CONCUR: A Framework for Continual Constrained and Unconstrained Routing},
-  author={Chen, Peter Baile and Li, Weiyue and Roth, Dan and Cafarella, Michael and Madden, Samuel and Andreas, Jacob},
-  journal={arXiv preprint arXiv:2512.09386},
-  year={2025}
+@inproceedings{chen2026concur,
+  title={CONCUR: A framework for continual constrained and unconstrained routing},
+  author={Chen, Peter Baile and Li, Weiyue and Roth, Dan and Cafarella, Mike and Madden, Samuel and Andreas, Jacob},
+  booktitle={International Conference on Learning Representations},
+  volume={2026},
+  pages={22140--22155},
+  year={2026}
 }
 ```
 
