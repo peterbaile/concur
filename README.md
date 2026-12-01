@@ -4,13 +4,19 @@
 
 If you find our code, or the paper helpful, please cite the paper
 ```
-@article{chen2025concur,
-  title={CONCUR: A Framework for Continual Constrained and Unconstrained Routing},
-  author={Chen, Peter Baile and Li, Weiyue and Roth, Dan and Cafarella, Michael and Madden, Samuel and Andreas, Jacob},
-  journal={arXiv preprint arXiv:2512.09386},
-  year={2025}
+@inproceedings{chen2026concur,
+  title={CONCUR: A framework for continual constrained and unconstrained routing},
+  author={Chen, Peter Baile and Li, Weiyue and Roth, Dan and Cafarella, Mike and Madden, Samuel and Andreas, Jacob},
+  booktitle={International Conference on Learning Representations},
+  volume={2026},
+  pages={22140--22155},
+  year={2026}
 }
 ```
+
+## Integrations
+
+- [vLLM Semantic Router](https://github.com/vllm-project/semantic-router): CONCUR-style per-request routing across model and reasoning-effort candidates is being added to the router. See the design proposal ([#6772](https://github.com/vllm-project/semantic-router/issues/6772), [#6900](https://github.com/vllm-project/semantic-router/pull/6900)) and the offline evaluation in `policy_eval` ([#7148](https://github.com/vllm-project/semantic-router/pull/7148)).
 
 ## Code walkthrough
 
