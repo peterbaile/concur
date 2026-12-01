@@ -12,6 +12,10 @@ If you find our code, or the paper helpful, please cite the paper
 }
 ```
 
+## Integrations
+
+- [vLLM Semantic Router](https://github.com/vllm-project/semantic-router): CONCUR-style per-request routing across model and reasoning-effort candidates is being added to the router. See the design proposal ([#6772](https://github.com/vllm-project/semantic-router/issues/6772), [#6900](https://github.com/vllm-project/semantic-router/pull/6900)) and the offline evaluation in `policy_eval` ([#7148](https://github.com/vllm-project/semantic-router/pull/7148)).
+
 ## Code walkthrough
 
 This repo walks you through an example using the [MMLU dataset](https://arxiv.org/abs/2009.03300).
